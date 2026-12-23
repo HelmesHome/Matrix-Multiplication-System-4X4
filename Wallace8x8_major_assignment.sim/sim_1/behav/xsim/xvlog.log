@@ -1,0 +1,14 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Dat/HK242/HDLLogicDesign/BTL/Wallace8x8_major_assignment/Wallace8x8_major_assignment.srcs/sources_1/new/4x4MatrixMulti.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module matrix_mult
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Dat/HK242/HDLLogicDesign/BTL/Wallace8x8_major_assignment/Wallace8x8_major_assignment.srcs/sources_1/new/FA.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module FA
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Dat/HK242/HDLLogicDesign/BTL/Wallace8x8_major_assignment/Wallace8x8_major_assignment.srcs/sources_1/new/HA.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module HA
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Dat/HK242/HDLLogicDesign/BTL/Wallace8x8_major_assignment/Wallace8x8_major_assignment.srcs/sources_1/new/adder_array.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module adder_array
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Dat/HK242/HDLLogicDesign/BTL/Wallace8x8_major_assignment/Wallace8x8_major_assignment.srcs/sources_1/new/and_array.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module and_array
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Dat/HK242/HDLLogicDesign/BTL/Wallace8x8_major_assignment/Wallace8x8_major_assignment.srcs/sources_1/new/wallace8x8.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module wallace8x8
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Dat/HK242/HDLLogicDesign/BTL/Wallace8x8_major_assignment/Wallace8x8_major_assignment.srcs/sim_1/new/test.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module matrix_mult_tb
