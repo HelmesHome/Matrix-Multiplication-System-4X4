@@ -1,6 +1,0 @@
-Time resolution is 1 ps
-Starting simulation...
-Time=35000: Loading inputs for A and B...
-Time=355000: Finished loading inputs.
-Time=525000: Simulation finished.
-$finish called at time : 525 ns : File "D:/Dat/HK242/HDLLogicDesign/BTL/Wallace8x8_major_assignment/Wallace8x8_major_assignment.srcs/sim_1/new/test.v" Line 88
